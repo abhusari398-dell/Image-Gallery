@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Image Gallery</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f3;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #243b55;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 15px;
+    background: #374f6b;
+    border-radius: 20px;
+}
+
+nav a:hover {
+    background: #ff9800;
+    color: black;
+}
+
+section {
+    margin: 20px 15px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #243b55;
+    margin-bottom: 20px;
+    border-left: 5px solid #ff9800;
+    padding-left: 12px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+#movies img {
+    height: 350px;
+    object-fit: contain;
+    background: #222;
+}
+
+footer {
+    background: #141e30;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    section {
+        margin: 12px;
+        padding: 15px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 230px;
+    }
+
+    #movies img {
+        height: 320px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📸 My Image Gallery</h1>
+    <p>Explore the Beauty of Images</p>
+</header>
+
+<nav>
+    <a href="#mountains">Mountains</a>
+    <a href="#movies">Movies</a>
+    <a href="#nature">Nature</a>
+    <a href="#cars">Cars</a>
+</nav>
+
+<section id="mountains">
+    <h2>🏔️ Mountains Album</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600" alt="Mountains">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600" alt="Snow Mountains">
+        <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?w=600" alt="Mountain Peaks">
+    </div>
+</section>
+
+<section id="movies">
+    <h2>🎬 Movie Posters Album</h2>
+    <div class="gallery">
+        <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" alt="Interstellar">
+        <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg" alt="The Dark Knight">
+        <img src="https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg" alt="Oppenheimer">
+    </div>
+</section>
+
+<section id="nature">
+    <h2>🌿 Nature Album</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600" alt="Forest">
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600" alt="Sunrise">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600" alt="Lake">
+    </div>
+</section>
+
+<section id="cars">
+    <h2>🚗 Cars Album</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600" alt="Luxury Car">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600" alt="Sports Car">
+        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=600" alt="Beautiful Car">
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 My Image Gallery | HTML & CSS Mini Project</p>
+</footer>
+
+</body>
+</html>
